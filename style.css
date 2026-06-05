@@ -1,19 +1,21 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #FFF8F0;
+    background-color: #FFF8F0; /* 배경색 */
     margin: 0;
     padding: 40px;
 }
 
 h1 {
-    color: #2c3e50;
+    color: #2c3e50; /* 글자색 */
 }
 
 p {
-    color: #2B2B2B;
+    color: #2B2B2B; /* 글자색 */
 }
 
 
+
+/* header */
 .site-header {
   position: fixed;
   top: 0;
@@ -44,3 +46,6 @@ p {
 .nav-menu a:hover {
   color: #e98b7d;
 }
+
+
+/*  */
